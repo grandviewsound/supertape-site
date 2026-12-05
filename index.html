@@ -3,30 +3,312 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
 <title>Supertape Field Recorder</title>
-<style>
-  :root { color-scheme: light dark; --ink: #16181c; --soft: #5a6070; --ground: #ffffff; --rule: #e2e5ea; }
-  @media (prefers-color-scheme: dark) { :root { --ink: #e8eaee; --soft: #a2a9b6; --ground: #121418; --rule: #2a2f37; } }
-  body { margin: 0; background: var(--ground); color: var(--ink);
-         font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; }
-  main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
-  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 .5rem; }
-  .lede { color: var(--soft); margin: 0 0 2rem; }
-  h2 { font-size: 1.1rem; margin: 2.2rem 0 .5rem; padding-bottom: .35rem; border-bottom: 1px solid var(--rule); }
-  p { margin: 0 0 .75rem; }
-  a { color: inherit; }
-</style>
+<meta name="description" content="A field recorder for professional sound work on iPhone. Broadcast WAV, with full metadata and Universal Category System support.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0826">
+<link rel="stylesheet" href="style.css?v=12">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="canonical" href="https://grandviewsound.github.io/supertape-site/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Supertape Field Recorder">
+<meta property="og:description" content="A field recorder for professional sound work on iPhone. Broadcast WAV, with full metadata and Universal Category System support.">
+<meta property="og:url" content="https://grandviewsound.github.io/supertape-site/">
+<meta property="og:image" content="https://grandviewsound.github.io/supertape-site/img/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-<main>
-<h1>Supertape Field Recorder</h1>
-<p class="lede">A field recorder for professional sound work on iPhone. Broadcast WAV, with your metadata written straight into the file.</p>
+<a class="skip" href="#main">Skip to content</a>
 
-<h2>Support</h2>
-<p>Questions, problems or suggestions: email <a href="mailto:supertape.support@icloud.com">supertape.support@icloud.com</a>. It helps to include your iPhone model, your iOS version and the Supertape version, which is shown in Settings.</p>
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+  <symbol id="logo" viewBox="0 0 1024 1024">
+    <rect width="1024" height="1024" rx="228" fill="#0f0b3e"/>
+    <rect x="141" y="141" width="742" height="134" rx="67" fill="#f0b155"/>
+    <rect x="141" y="343" width="742" height="134" rx="67" fill="#cc6440"/>
+    <rect x="141" y="546" width="742" height="134" rx="67" fill="#9c3c63"/>
+    <rect x="141" y="748" width="742" height="134" rx="67" fill="#6e357f"/>
+  </symbol>
+</svg>
 
-<h2>Privacy</h2>
-<p>Supertape doesn't collect your data. Read the <a href="privacy/">privacy policy</a>.</p>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="./"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg>Supertape</a>
+    <nav aria-label="Site">
+      <a href="#spectrogram">Spectrogram</a>
+      <a href="#metadata">Metadata</a>
+      <a href="#editing">Editing</a>
+      <a class="keep" href="#support">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Supertape</h1>
+      <p class="lede">A field recorder for professional sound work on iPhone. Broadcast WAV, with full metadata and Universal Category System support.</p>
+      <div class="actions">
+        <span class="soon">Coming soon to the App Store</span>
+        <a class="jump" href="#spectrogram">Take a look ↓</a>
+      </div>
+    </div>
+    <div class="phone hero-shot"><img src="img/shots/record.webp" width="924" height="2000" alt="Supertape’s Record screen: the back microphones in stereo, a live spectrogram, time-of-day timecode beside the counter, left and right meters, and the record button."></div>
+  </div>
+</section>
+
+<section class="section" id="spectrogram">
+  <div class="wrap feature-grid">
+    <div>
+      <p class="kicker k1">01 · Spectrogram</p>
+      <h2>Every little detail.</h2>
+      <p class="big">A GPU-driven spectrogram, mel-scaled, per channel, and sharp at any zoom.</p>
+      <ul class="points">
+        <li><strong>Pinch anywhere</strong>Time, frequency, or both at once. Zoom in and it re-analyses what’s on screen, so detail sharpens instead of blurring.</li>
+        <li><strong>Every channel</strong>A lane per channel, or all of them combined.</li>
+        <li><strong>Waveform and spectrum</strong>Switch the display to a waveform or a spectrum analyzer, live while recording and in the player.</li>
+      </ul>
+    </div>
+    <div class="phone side-shot"><img src="img/shots/player.webp" width="924" height="2000" loading="lazy" alt="The player showing a siren: a stack of bright harmonics sweeping up and down across the spectrogram, with the take’s overview below."></div>
+  </div>
+
+  <div class="wrap">
+    <article class="panel colors">
+      <div class="colors-text">
+        <h3>Custom spectrogram colors</h3>
+        <p>Eighteen presets, or make your own custom color palette. Randomize until something clicks, flip quiet and loud, then dial in brightness, hue and vividness.</p>
+      </div>
+      <ul class="presets">
+        <li><img src="img/presets/amber.webp" width="480" height="501" loading="lazy" alt="The siren in Amber."><span>Amber</span></li>
+        <li><img src="img/presets/multicolor.webp" width="480" height="501" loading="lazy" alt="The siren in Multicolor."><span>Multicolor</span></li>
+        <li><img src="img/presets/viridis.webp" width="480" height="501" loading="lazy" alt="The siren in Viridis."><span>Viridis</span></li>
+        <li><img src="img/presets/night-vision.webp" width="480" height="501" loading="lazy" alt="The siren in Night Vision."><span>Night Vision</span></li>
+        <li><img src="img/presets/ice.webp" width="480" height="501" loading="lazy" alt="The siren in Ice."><span>Ice</span></li>
+        <li><img src="img/presets/bowser.webp" width="480" height="501" loading="lazy" alt="The siren in Bowser."><span>Bowser</span></li>
+        <li><img src="img/presets/violet.webp" width="480" height="501" loading="lazy" alt="The siren in Violet."><span>Violet</span></li>
+        <li><img src="img/presets/blue-crush.webp" width="480" height="501" loading="lazy" alt="The siren in Blue Crush."><span>Blue Crush</span></li>
+        <li><img src="img/presets/jungle.webp" width="480" height="501" loading="lazy" alt="The siren in Jungle."><span>Jungle</span></li>
+        <li><img src="img/presets/rainbow.webp" width="480" height="501" loading="lazy" alt="The siren in Rainbow."><span>Rainbow</span></li>
+        <li><img src="img/presets/bubblegum.webp" width="480" height="501" loading="lazy" alt="The siren in Bubblegum."><span>Bubblegum</span></li>
+        <li><img src="img/presets/peach-fuzz.webp" width="480" height="501" loading="lazy" alt="The siren in Peach Fuzz."><span>Peach Fuzz</span></li>
+        <li><img src="img/presets/neon-disco.webp" width="480" height="501" loading="lazy" alt="The siren in Neon Disco."><span>Neon Disco</span></li>
+        <li><img src="img/presets/jolly-rancher.webp" width="480" height="501" loading="lazy" alt="The siren in Jolly Rancher."><span>Jolly Rancher</span></li>
+        <li><img src="img/presets/psychedelic.webp" width="480" height="501" loading="lazy" alt="The siren in Psychedelic."><span>Psychedelic</span></li>
+        <li><img src="img/presets/vibing.webp" width="480" height="501" loading="lazy" alt="The siren in Vibing."><span>Vibing</span></li>
+        <li><img src="img/presets/grayscale.webp" width="480" height="501" loading="lazy" alt="The siren in Grayscale."><span>Grayscale</span></li>
+        <li><img src="img/presets/paper.webp" width="480" height="501" loading="lazy" alt="The siren in Paper."><span>Paper</span></li>
+      </ul>
+    </article>
+
+    <!-- Shown by maker.js; without scripts there is nothing to try. -->
+    <article class="panel maker" id="maker" data-levels="img/presets/siren-levels.webp" hidden>
+      <h3>Make your own</h3>
+      <div class="maker-preview">
+        <canvas class="maker-picture" width="1440" height="560" role="img" aria-label="The siren in your colors."></canvas>
+        <canvas class="maker-ramp" width="512" height="1" aria-hidden="true"></canvas>
+        <div class="maker-ramp-labels" aria-hidden="true"><span>Quiet</span><span>Loud</span></div>
+      </div>
+      <div class="maker-controls">
+        <div class="maker-group maker-actions">
+          <div class="maker-row">
+            <button type="button" data-act="randomize">Randomize</button>
+            <button type="button" data-act="true-random">True Random</button>
+          </div>
+          <div class="maker-row three">
+            <button type="button" data-act="undo" disabled>Undo</button>
+            <button type="button" data-act="redo" disabled>Redo</button>
+            <button type="button" data-act="flip">Flip</button>
+          </div>
+        </div>
+        <div class="maker-group maker-jogs">
+        <label class="jog">
+          <span class="jog-head"><span>Brightness</span><output></output></span>
+          <input type="range" min="-1" max="1" step="0.01" value="0" data-adjust="lightness" data-low="Darker" data-high="Brighter">
+        </label>
+        <label class="jog">
+          <span class="jog-head"><span>Hue</span><output></output></span>
+          <input type="range" min="-1" max="1" step="0.01" value="0" data-adjust="hue" data-low="Turn Left" data-high="Turn Right">
+        </label>
+        <label class="jog">
+          <span class="jog-head"><span>Vividness</span><output></output></span>
+          <input type="range" min="-1" max="1" step="0.01" value="0" data-adjust="chroma" data-low="Muted" data-high="Vivid">
+        </label>
+        </div>
+        <div class="maker-group maker-colors">
+          <div class="swatches">
+          <label><input type="color" value="#000000"><span>Quietest</span></label>
+          <label><input type="color" value="#000000"><span>Quiet</span></label>
+          <label><input type="color" value="#000000"><span>Middle</span></label>
+          <label><input type="color" value="#000000"><span>Loud</span></label>
+          <label><input type="color" value="#000000"><span>Loudest</span></label>
+          </div>
+          <div class="maker-row one">
+            <button type="button" data-act="blend">Blend Quietest to Loudest</button>
+            <select class="maker-preset" aria-label="Start from a preset"><option value="">Start from a preset</option></select>
+          </div>
+        </div>
+        <label class="maker-name-field"><span>Name</span><input class="maker-name" type="text" maxlength="40" value="My Colors" autocomplete="off" spellcheck="false"></label>
+        <button type="button" class="primary maker-download" data-act="download">Download for Supertape</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section alt" id="metadata">
+  <div class="wrap split">
+    <div>
+      <p class="kicker k2">02 · Metadata and UCS</p>
+      <h2>Labelled in the field.</h2>
+      <p class="big">Every take carries its details inside the WAV, so it arrives in your edit or sound library labelled, timestamped and ready to use. There are no sidecar files and no database to lose.</p>
+      <ul class="points">
+        <li><strong>UCS categories</strong>Category and subcategory from the Universal Category System, so your takes sort and name the same way in any library.</li>
+        <li><strong>Notes and keywords</strong>With keyword suggestions generated from your category and notes, on your device.</li>
+        <li><strong>Voice Slate</strong>Say what it is. It’s transcribed on the iPhone, and the slate audio is never kept.</li>
+        <li><strong>Photo, place and markers</strong>A reference photo, where it was recorded, and markers that land in your editor right where you dropped them.</li>
+        <li><strong>Wildlife identification</strong>Google’s Perch model listens to the take on the iPhone and names the birds, insects, frogs and other animals in it, checked against sightings near where you recorded at that time of year.</li>
+        <li><strong>Timecode</strong>Time-of-day timecode, at the frame rate you choose.</li>
+        <li><strong>Search</strong>Across names, folders and everything embedded in the files.</li>
+      </ul>
+    </div>
+    <figure class="file-card" aria-label="An example take and the metadata inside it">
+      <div class="file-head">
+        <svg viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#0b0826"/><path d="M7 15h1M10 11v8M13 8v14M16 12v6M19 9v12M22 13v4" stroke="#f0b155" stroke-width="2" stroke-linecap="round"/></svg>
+        WATRSurf_Waves Crash On Rocks.wav
+      </div>
+      <dl>
+        <div><dt>Category</dt><dd><span class="tag">WATER</span><span class="tag sub">SURF</span></dd></div>
+        <div><dt>CatID</dt><dd class="mono">WATRSurf</dd></div>
+        <div><dt>Description</dt><dd>Waves crash on rocks, steady roar, close</dd></div>
+        <div><dt>Keywords</dt><dd>coastline, shoreline, beach, wash, roar</dd></div>
+        <div><dt>Location</dt><dd>North America, United States, Maine, Bar Harbor</dd></div>
+        <div><dt>Timecode</dt><dd><span class="mono">06:42:17:08</span> · 24 fps</dd></div>
+        <div><dt>Markers</dt><dd>Big wave · Gull · Foghorn</dd></div>
+        <div><dt>Photo</dt><dd>Reference photo attached</dd></div>
+        <div><dt>Format</dt><dd>48 kHz · 24-bit · Stereo</dd></div>
+      </dl>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="editing">
+  <div class="wrap">
+    <p class="kicker k3">03 · Editing</p>
+    <h2>Clean it up before it leaves the phone.</h2>
+    <p class="big">Nothing touches the take until you save. Every change is a new version you can undo, and the original goes to Recently Deleted, so you can always get it back.</p>
+
+    <article class="panel">
+      <div>
+        <h3>Spectral Remove</h3>
+        <p>Draw a box around a cough, a bird call or a phone, and Remove fills it from the sound around it. Steady background noise is carried in at its own level, and steady tones such as hum carry straight through, so what was in the box is gone without leaving a hole.</p>
+        <p>Up to 30 seconds at a time.</p>
+      </div>
+      <div class="ba">
+        <figure>
+          <div class="crop"><img src="img/shots/remove-before.webp" width="924" height="1552" loading="lazy" alt="Edit mode, Spectral: a box drawn around a bird call between 1.4 and 3.9 kHz, with Remove below."></div>
+          <figcaption>Before</figcaption>
+        </figure>
+        <figure>
+          <div class="crop"><img src="img/shots/remove-after.webp" width="924" height="1552" loading="lazy" alt="The same box after Remove: the call is gone and the box holds only the background around it."></div>
+          <figcaption>After Remove</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <div class="cards">
+      <article class="card">
+        <div class="crop"><img src="img/shots/trim.webp" width="924" height="1764" loading="lazy" alt="Trim in edit mode: blue handles pulled in around a sound, with the kept range, the time removed, and the Trim button below."></div>
+        <div>
+          <h3>Trim</h3>
+          <p>Drag either handle and you hear the audio right at the edge as you go, the reliable way to find where handling noise really stops. Zoomed in, a handle held at the edge scrolls the take under it.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="crop"><img src="img/shots/cut.webp" width="924" height="1764" loading="lazy" alt="Cut in edit mode: a red selection in the middle of the take, dashed lines marking the crossfade, and the Crossfade slider at 0.16 seconds."></div>
+        <div>
+          <h3>Cut with crossfades</h3>
+          <p>Select the middle and cut it out. An equal-power crossfade blends the join so it doesn’t click, built only from audio you’re keeping, and the new length is shown before you commit.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="crop"><img src="img/shots/eq.webp" width="924" height="1764" loading="lazy" alt="EQ in edit mode: the curve with a high-pass, a low shelf cut 7.5 dB at 459 Hz and a low-pass, a siren’s spectrogram below it, the band chips, Bypass and Apply EQ."></div>
+        <div>
+          <h3>EQ</h3>
+          <p>Six bands: high-pass, low shelf, two bells, high shelf and low-pass. The spectrogram underneath is drawn as the EQ will leave the take, so you watch a cut darken it as you drag. Hold a finger on a band’s shading to hear only what it takes out.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="crop"><img src="img/shots/varispeed.webp" width="924" height="1764" loading="lazy" alt="Varispeed at 28%: the fader reads minus 22 semitones and 1 cent, with a record button at the end of the row."></div>
+        <div>
+          <h3>Varispeed</h3>
+          <p>A tape-style speed fader from 1% to 300%, pitch and speed together, fine enough to set to the cent. Record what you play as a new take; the original stays exactly as recorded.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="more">
+  <div class="wrap">
+    <p class="kicker k4">04 · Everything else</p>
+    <h2>The rest of the kit.</h2>
+    <div class="cols">
+      <div>
+        <h3>Recording</h3>
+        <ul>
+          <li>Broadcast WAV from the built-in microphones or a connected interface, at the bit depth and sample rate you choose. Multichannel interfaces are recorded in full.</li>
+          <li>Long takes run past the 4 GB WAV limit as a single RF64 file.</li>
+          <li>Pre-Roll keeps the seconds before you pressed record.</li>
+          <li>Records in the background and with the screen locked. Start a take from Control Center or the Lock Screen.</li>
+          <li>Four-channel ambisonic (ambiX) recording on iPhone 16 and later.</li>
+          <li>Peak, loudness, RMS and A-weighted meters, and headphone monitoring.</li>
+        </ul>
+      </div>
+      <div class="second">
+        <h3>Library and export</h3>
+        <ul>
+          <li>Nested folders, and search across names and embedded metadata.</li>
+          <li>Export as FLAC, AIFF or WavPack, or a whole folder as a ZIP.</li>
+          <li>File Server: download takes from any browser on the same Wi-Fi, protected by a PIN.</li>
+          <li>Share a video to Supertape to save its sound as a WAV.</li>
+          <li>Files app access, and an optional Safety Backup to iCloud Drive.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section support" id="support">
+  <div class="wrap split">
+    <div>
+      <h2>Support</h2>
+      <p>Questions, problems or suggestions: email <a href="mailto:supertape.support@icloud.com">supertape.support@icloud.com</a>. It helps to include your iPhone model, your iOS version and the Supertape version, which is shown in Settings.</p>
+    </div>
+    <div>
+      <h2>Privacy</h2>
+      <p>Supertape doesn’t collect your data: no accounts, analytics, advertising or tracking. Read the <a href="privacy/">privacy policy</a>.</p>
+      <p>This website has no cookies, analytics or trackers either, and loads nothing from anywhere else.</p>
+    </div>
+  </div>
+</section>
+
 </main>
+
+<footer>
+  <div class="wrap">
+    <span>Supertape Field Recorder</span>
+    <nav aria-label="Footer">
+      <a href="#support">Support</a>
+      <a href="privacy/">Privacy</a>
+    </nav>
+  </div>
+</footer>
+<script src="maker.js?v=1" defer></script>
 </body>
 </html>
